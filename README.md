@@ -44,7 +44,7 @@ This project is **API-only** (no frontend) and designed for **machine tests, int
 ## Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/vaisagh-mp/taskmanager.git
 cd taskmanager
 
 
